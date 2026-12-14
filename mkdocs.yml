@@ -1,0 +1,10 @@
+site_name: "Huayi’s Notebook"
+site_url: https://note.huaeryi.top/
+theme:
+  name: material
+  language: zh
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.arithmatex

@@ -1,0 +1,17 @@
+# Local files, credentials and build output
+.DS_Store
+Thumbs.db
+.vs/
+*.sqlite
+*.sqlite3
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+/site/
+.venv/
+__pycache__/
